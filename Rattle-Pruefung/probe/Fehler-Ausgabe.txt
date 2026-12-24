@@ -1,0 +1,1 @@
+FEHLER: Zeile 2: Teilen durch 0 geht nicht.

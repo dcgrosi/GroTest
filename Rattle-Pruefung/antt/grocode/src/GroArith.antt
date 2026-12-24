@@ -1,0 +1,93 @@
+-- GroCode-Rechenkern, formalisiert und bewiesen mit AnTT (Teil des Rattle-Projekts).
+--
+-- Formalisiert ist die Teilmenche von GroCode, die Zahlen rechnet:
+--   ZAHL, + - * /, Vorzeichen (Minus davor), Klammern.
+-- Sie entspricht im Original-Interpreter (grocode-interpreter-2026-12-09.py)
+-- den Satzbaum-Knoten  zahl, plus, minus, mal, durch, minusvorzeichen
+-- und ihrer Auswertung in Läufer.wert / Läufer.rechne.
+--
+-- Modell-Vereinbarungen (stehen auch im Prüfbericht):
+--   - Werte sind ganze Zahlen (ℕ, nativ). Komma- und Textwerte gehören nicht zum Kern.
+--   - Plus rechnet wie in GroCode; Minus stoppt bei 0 (keine negativen ℕ).
+--   - Teilen durch 0 ergibt im Modell 0. GroCode selbst bricht mit
+--     „Teilen durch 0 geht nicht." ab. Das Modell sagt nur: 0 ist das Ergebnis,
+--     wenn man weiterrechnet, statt abzubrechen.
+
+from Prim.Native.Nat use ℕ, suc, zero, ◌+◌, ◌-◌, ◌*◌, ◌/◌
+from native.Nat use add_assoc, add_comm, mul_comm
+from std.Path use refl, ◌≡◌
+
+-- Der Satzbaum für Zahlenausdrücke, wie ihn „les" in GroCode baut.
+pub data GroA : Type 0 where
+  gz : ℕ → GroA
+  gplus : GroA → GroA → GroA
+  gminus : GroA → GroA → GroA
+  gmal : GroA → GroA → GroA
+  gdurch : GroA → GroA → GroA
+  gvorz : GroA → GroA
+
+-- Der Wert eines Satzteils, wie „wert" im Läufer von GroCode.
+pub wert : GroA → ℕ
+wert (gz n) = n
+wert (gplus a b) = wert a + wert b
+wert (gminus a b) = wert a - wert b
+wert (gmal a b) = wert a * wert b
+wert (gdurch a b) = wert a / wert b
+wert (gvorz a) = zero - wert a
+
+-- ─── Maschinengeprüfte Sätze ───
+--
+-- Stand: Diese Datei ist noch NICHT von AnTT geprüft. Der AnTT-Prüfer
+-- (cargo build --release -p antt) braucht rund 9 GiB RAM zum Bauen;
+-- die Prüfumgebung hielt nur 4 GiB bereit (cgroup-Limit), der Bau von
+-- antt-elab wurde wiederholt vom Speicherkiller beendet (SIGKILL).
+-- Dieselben Sätze sind in Lean geprüft: ../../lean/GroCode-Rechenkern.lean.
+-- Sobald der AnTT-Prüfer auf einer größeren Maschine gebaut ist, hier
+-- nachholen:  antt check src  (im Ordner dieser Datei, PROJECT darüber).
+
+-- Die erste Browserprobe vom 24.12.2026: DRUCKE 2+3. ergibt 5.
+probe-2-plus-3 : wert (gplus (gz 2) (gz 3)) ≡ 5
+unfolding wert
+probe-2-plus-3 = refl
+
+-- Punkt vor Strich: 2 + 3 * 4 ergibt 14, nicht 20.
+probe-punkt-vor-strich : wert (gplus (gz 2) (gmal (gz 3) (gz 4))) ≡ 14
+unfolding wert
+probe-punkt-vor-strich = refl
+
+-- Plus vertauscht die Seiten: a + b ≡ b + a.
+plus-vertauschbar : (a b : GroA) → wert (gplus a b) ≡ wert (gplus b a)
+unfolding wert
+plus-vertauschbar a b = add_comm (wert a) (wert b)
+
+-- Mal vertauscht die Seiten: a * b ≡ b * a.
+mal-vertauschbar : (a b : GroA) → wert (gmal a b) ≡ wert (gmal b a)
+unfolding wert
+mal-vertauschbar a b = mul_comm (wert a) (wert b)
+
+-- Klammern beim Plus: (a + b) + c ≡ a + (b + c).
+plus-klammern : (a b c : GroA) →
+  wert (gplus (gplus a b) c) ≡ wert (gplus a (gplus b c))
+unfolding wert
+plus-klammern a b c = add_assoc (wert a) (wert b) (wert c)
+
+-- Mal verteilt sich aufs Plus: a * (b + c) ≡ a * b + a * c.
+mal-verteilt : (a b c : GroA) →
+  wert (gmal a (gplus b c)) ≡ wert (gplus (gmal a b) (gmal a c))
+unfolding wert
+mal-verteilt a b c = omega
+
+-- Gezeigte Grenzen des Modells:
+
+-- Ohne negative Zahlen stoppt Minus bei 0: „0 - 5" ergibt 0, nicht -5.
+-- Im Original-Interpreter von GroCode wären -5 möglich (Python-Zahlen).
+vorz-clippt : wert (gvorz (gz 5)) ≡ zero
+unfolding wert
+vorz-clippt = refl
+
+-- Im Modell teilt x durch 0 zu 0. GroCode selbst bricht ab
+-- („Teilen durch 0 geht nicht.", siehe ../../probe/Fehler-Ausgabe.txt).
+durch-null-modell : wert (gdurch (gz 7) (gz 0)) ≡ zero
+unfolding wert
+durch-null-modell = refl
+

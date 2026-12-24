@@ -1,0 +1,10 @@
+5
+14
+antworte selbst
+5! = 120
+╔════════════════════════════════════════════╗
+║  GroCode — Programmieren auf Deutsch       ║
+║  Erfunden von Dennis C. Großer (GroTeck)   ║
+║  Ausgearbeitet mit Kimi und Claude         ║
+║  Sprache der Dichter und Denker.           ║
+╚════════════════════════════════════════════╝
