@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was bleibt? · GroTest 06</title>
+<style>
+*{box-sizing:border-box}body{background:#101820;color:#f5f7fb;font:17px/1.5 system-ui;margin:auto;max-width:640px;padding:18px}header,footer,small{font-size:13px;color:#a6c1d6}h1{font-size:2rem;margin:.5em 0}button,select{background:#20394b;color:white;border:1px solid #6e8aa0;border-radius:10px;padding:11px;font:inherit;min-height:48px}button{cursor:pointer}button:active{background:#486682}section,.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}section div{flex:1;background:#1a2936;padding:12px;border-radius:12px;text-align:center}b{color:#ffb25d}strong{color:#67e1d6}span{display:block;font-size:23px;min-height:3em;overflow-wrap:anywhere}#out{min-height:6em}footer{margin-top:24px}summary{cursor:pointer}
+</style>
+<header>26.12.2026 · GT-BIO-QUER-06 · GroTeck · GroTest</header>
+<h1>Was bleibt?</h1>
+Wähle die Dinge und die Startmenge links. Jede Taste zeigt einen neuen Versuch vom selben Start aus.
+<div class="row"><select id="art" aria-label="Gegenstand"><option value="🍬">Bonbons</option><option value="🍎">Äpfel</option><option value="🔩">Schrauben</option><option value="●">Punkte</option></select>
+<select id="zahl" aria-label="Startmenge"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></div>
+<small>Vorher</small>
+<section><div>Links<span id="start"></span></div><div>Rechts<span>–</span></div></section>
+<div class="row"><button id="teilen">Eins nach rechts</button><button id="weg">Eins vom Tisch</button><button id="plus">Eins dazu</button><button id="neu">Zurücksetzen</button></div>
+<small>Nachher</small>
+<section><div>Links<span id="links"></span></div><div>Rechts<span id="rechts"></span></div></section>
+<div aria-live="polite" id="out"></div>
+<details><summary>Wie kommt die Antwort zustande?</summary>
+<p>Drei beschriftete Beispiele mit Bonbons geben die Namen vor. Aus 3 links und 0 rechts werden 2 und 1 beim Umlegen, 2 und 0 beim Wegnehmen oder 4 und 0 beim Hinzufügen.</p>
+<p>Das Programm vergleicht die Anzahlen links, rechts und insgesamt. Für jede zählt nur, ob sie steigt, sinkt oder gleich bleibt. Die Bilder dienen dir zum Anschauen. Das Programm liest bereits getrennte Gruppen von Symbolen. Gleiche Endstände verraten keinen genauen Bewegungsablauf.</p>
+<p id="tests"></p></details>
+<footer>GroTest · GroTeck · GT-BIO-QUER-06 · 26.12.2026</footer>
+<script>
+const el = id => document.getElementById(id)
+const bild = (symbol, l, r) => [symbol.repeat(l), symbol.repeat(r)]
+function mengen(paar) {
+  const [l,r] = paar.map(s => Array.from(s).length)
+  return [l,r,l+r]
+}
+function muster(vor,nach) {
+  const a = mengen(vor)
+  return mengen(nach).map((n,i)=>Math.sign(n-a[i])).join(',')
+}
+const beispiele = new Map()
+for (const [l,r,name] of [[2,1,'Umgelegt'],[2,0,'Weggenommen'],[4,0,'Hinzugefügt']])
+  beispiele.set(muster(bild('🍬',3,0),bild('🍬',l,r)),name)
+function erkennen(vor,nach) {
+  return beispiele.get(muster(vor,nach)) ?? 'Kein passendes Beispiel'
+}
+function zeigen(dl=0,dr=0) {
+  const s = el('art').value, n = Number(el('zahl').value)
+  const vor = bild(s,n,0), nach = bild(s,n+dl,dr)
+  el('start').textContent = vor[0]
+  el('links').textContent = nach[0] || '–'
+  el('rechts').textContent = nach[1] || '–'
+  const [l,r,summe] = mengen(nach)
+  el('out').innerHTML = dl === 0 ? 'Was verändert sich links? Was bleibt auf dem ganzen Tisch?' :
+    '<strong>'+erkennen(vor,nach)+'</strong><br>Links liegen jetzt '+l+' statt '+n+'.<br><b>Auf dem Tisch liegen '+l+' + '+r+' = '+summe+'.</b> '+(summe===n?'Die Gesamtzahl bleibt gleich.':'Vorher waren es '+n+'.')
+}
+el('teilen').onclick=()=>zeigen(-1,1)
+el('weg').onclick=()=>zeigen(-1,0)
+el('plus').onclick=()=>zeigen(1,0)
+for(const id of ['zahl','art']) el(id).onchange=()=>zeigen()
+el('neu').onclick=()=>zeigen()
+zeigen()
+// Erwartete Antworten stehen getrennt von der Zuordnung der Muster.
+let treffer=0, faelle=0
+for(const s of ['🍎','🔩','●']) {
+  for(const [a,b,c,d,soll] of [
+    [3,0,2,1,'Umgelegt'],[3,0,2,0,'Weggenommen'],[3,0,4,0,'Hinzugefügt'],
+    [6,0,3,3,'Umgelegt'],[6,0,4,2,'Umgelegt'],[5,1,2,1,'Weggenommen'],
+    [1,2,4,2,'Hinzugefügt'],[3,0,3,0,'Kein passendes Beispiel'],
+    [3,0,1,1,'Kein passendes Beispiel'],[0,2,1,1,'Kein passendes Beispiel']
+  ]) {
+    faelle++
+    if(erkennen(bild(s,a,b),bild(s,c,d))===soll) treffer++
+    else console.error(s,a,b,c,d,soll)
+  }
+}
+el('tests').textContent=treffer+' von '+faelle+' festgelegten Prüfungen bestanden.'
+</script>
+</html>

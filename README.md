@@ -18,3 +18,9 @@ Weitere Prüfbereiche werden nach eigener Prüfung ergänzt. Die Originale bleib
 [GT-BIO-QUER-03 · Ergebnisse und ausführbare Prüfung](GT-BIO-QUER-03/README.md)
 
 26.12.2026 · Bei 1.404 konstruierten Fragen erreichte die Volltextsuche 731 richtige Ersttreffer, der Fachbonus 767 und die nachträgliche Kombination aus Titel- und Volltextsuche 777. Der gesamte Gewinn der Kombination entfiel auf Fragen mit beiden Fachnamen. Die Auswertung trennt Erstlauf und Gegenprobe.
+
+## Dritter Prüfbereich – Lernen durch Zeigen
+
+[GT-BIO-QUER-06 · Was bleibt, wenn ich ein Bonbon verschiebe?](GT-BIO-QUER-06/README.md)
+
+26.12.2026 · Interaktive Offline-Demo zu Mengen und Beziehungen. Drei Bonbonbeispiele, 30 geprüfte Fälle mit Äpfeln, Schrauben und Punkten. Die Merkmale sind vorgegeben.
