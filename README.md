@@ -30,3 +30,9 @@ Weitere Prüfbereiche werden nach eigener Prüfung ergänzt. Die Originale bleib
 [GT-BIO-QUER-07 · Welche Vergleiche findet das Programm selbst?](GT-BIO-QUER-07/README.md)
 
 26.12.2026 · Aus 16 Bonbonbeispielen wählt das Programm drei von 40 möglichen Vergleichen aus. Mit Zwischenständen, Gegenproben und ausführbarem Python-Code.
+
+## Fünfter Prüfbereich – Mengen aus Bildern erkennen
+
+[GT-BIO-QUER-08 · Drei Punkte. Einer wandert nach rechts.](GT-BIO-QUER-08/README.md)
+
+26.12.2026 · Zwei Zählverfahren im Vergleich an 2.436 künstlich erzeugten Bildpaaren. Mit sichtbarem Fehlerbeispiel und ausführbarer Prüfung.

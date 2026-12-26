@@ -1,0 +1,9 @@
+Bedingung | Paare | alle vier Zahlen richtig | Beziehung richtig | beides richtig
+Abstand | Flächen | 609 | 609 | 609 | 609
+Abstand | Farbkanäle | 609 | 609 | 609 | 609
+Störpunkte | Flächen | 609 | 609 | 609 | 609
+Störpunkte | Farbkanäle | 609 | 609 | 609 | 609
+Kontakt bunt | Flächen | 609 | 15 | 236 | 15
+Kontakt bunt | Farbkanäle | 609 | 609 | 609 | 609
+Kontakt einfarbig | Flächen | 609 | 15 | 236 | 15
+Kontakt einfarbig | Farbkanäle | 609 | 15 | 236 | 15
