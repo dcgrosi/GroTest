@@ -24,3 +24,9 @@ Weitere Prüfbereiche werden nach eigener Prüfung ergänzt. Die Originale bleib
 [GT-BIO-QUER-06 · Was bleibt, wenn ich ein Bonbon verschiebe?](GT-BIO-QUER-06/README.md)
 
 26.12.2026 · Interaktive Offline-Demo zu Mengen und Beziehungen. Drei Bonbonbeispiele, 30 geprüfte Fälle mit Äpfeln, Schrauben und Punkten. Die Merkmale sind vorgegeben.
+
+## Vierter Prüfbereich – Vergleiche auswählen
+
+[GT-BIO-QUER-07 · Welche Vergleiche findet das Programm selbst?](GT-BIO-QUER-07/README.md)
+
+26.12.2026 · Aus 16 Bonbonbeispielen wählt das Programm drei von 40 möglichen Vergleichen aus. Mit Zwischenständen, Gegenproben und ausführbarem Python-Code.

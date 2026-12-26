@@ -1,0 +1,24 @@
+Start · Beispiele 3 · passende Minimalsätze 3 · Vergleiche je Satz 1
+(0, 2, 1, 1) ?
+(2, 2, 2, 2) ?
+(3, 0, 2, 1) umlegen
+2385 Fälle: 831 richtig, 400 falsch, 1154 offen
+Spiegel · Beispiele 4 · passende Minimalsätze 1 · Vergleiche je Satz 1
+Gewichte ((1, 1, -1, -1),)
+(0, 2, 1, 1) umlegen
+(2, 2, 2, 2) umlegen
+(3, 0, 2, 1) umlegen
+2385 Fälle: 1643 richtig, 742 falsch, 0 offen
+Erweitert · Beispiele 14 · passende Minimalsätze 12 · Vergleiche je Satz 3
+(0, 2, 1, 1) ?
+(2, 2, 2, 2) ?
+(3, 0, 2, 1) umlegen
+2385 Fälle: 176 richtig, 0 falsch, 2209 offen
+Kontrast · Beispiele 16 · passende Minimalsätze 1 · Vergleiche je Satz 3
+Gewichte ((0, 1, 0, -1), (1, 0, -1, 0), (1, 1, -1, -1))
+(0, 2, 1, 1) umlegen
+(2, 2, 2, 2) gleich
+(3, 0, 2, 1) umlegen
+2385 Fälle: 2385 richtig, 0 falsch, 0 offen
+Größere Mengen · mindestens eine Gruppe über sechs
+12240 Fälle: 12240 richtig, 0 falsch, 0 offen
