@@ -12,3 +12,9 @@ GroCode – Programmieren auf Gro. Deutschsprachige experimentelle Programmiersp
 Erste dokumentierte Browserprobe am 24.12.2026: Modul 1 geöffnet; `DRUCKE 2+3.` ergab `5`. Dies ist eine Funktionsstichprobe, keine Vollprüfung aller Module.
 
 Weitere Prüfbereiche werden nach eigener Prüfung ergänzt. Die Originale bleiben an ihren vorhandenen Orten.
+
+## Zweiter Prüfbereich – Quellenabruf
+
+[GT-BIO-QUER-03 · Ergebnisse und ausführbare Prüfung](GT-BIO-QUER-03/README.md)
+
+26.12.2026 · Bei 1.404 konstruierten Fragen erreichte die Volltextsuche 731 richtige Ersttreffer, der Fachbonus 767 und die nachträgliche Kombination aus Titel- und Volltextsuche 777. Der gesamte Gewinn der Kombination entfiel auf Fragen mit beiden Fachnamen. Die Auswertung trennt Erstlauf und Gegenprobe.
