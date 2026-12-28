@@ -1,0 +1,35 @@
+-- Bauplan – noch nicht geprüft: Diese Datei bindet die Rattle-Verträge an das
+-- AnTT-Modell. Sie wird vom Rattle-Compiler neben src/lib.rt gelesen, sobald
+-- die Werkzeugkette gebaut ist. Aufbau folgt examples/exprc/specs/Twins.antt.
+--
+-- Offen bis zur ersten kompilierten Fassung: die genauen Namen der
+-- Wort-Teilung im x86-Modell (hier udiv angesetzt) und die Behandlung
+-- von Teilung durch 0 im Vertrag.
+
+from Prim.Native.Nat use ℕ, zero, ◌+◌, ◌-◌, ◌*◌, ◌/◌
+use X86.Std.BitVec
+use X86.Base.Bits
+from X86User.Machine.Interface use U64
+from RattleIntegers.Integer use ℤ
+from Rattle.core.specs.Numbers.Int use unsigned
+from grocode.types use groa-GroA as GroA
+
+-- Das 64-Bit-Wort als natürliche Zahl (modulo 2^64).
+abbrev pub word : U64 → ℕ
+word x = Bits.toNat x
+
+-- Eine Zahl als Wort im zwei-Komplement (64 Bit).
+abbrev pub bits : ℤ → U64
+bits n = Bits.ofNat 64 (unsigned 64 n)
+
+abbrev pub eval : GroA → ℕ
+eval (Zahl n) = word (bits n)
+eval (Plus a b) = word (bits-Eval a + bits-Eval b)
+eval (Minus a b) = word (bits-Eval a - bits-Eval b)
+eval (Mal a b) = word (bits-Eval a * bits-Eval b)
+eval (Durch a b) = word (udiv (bits-Eval a) (bits-Eval b))
+eval (Vorzeichen a) = word (BitVec.neg (bits-Eval a))
+
+-- Der Wert eines Satzteils als Wort, zum Zusammenbauen der Zeilen oben.
+abbrev pub bits-Eval : GroA → U64
+bits-Eval a = Bits.ofNat 64 (word (eval a))

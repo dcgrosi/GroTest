@@ -1,0 +1,54 @@
+// Bauplan – noch nicht kompiliert. Der Rattle-Compiler muss erst gebaut werden
+// (bootstrap.sh: 4–6 Stunden auf 12 Kernen mit 32 GiB, zu groß für die
+// Prüfumgebung). Stil, Verträge und Aufbau folgen dem Beispiel
+// examples/exprc im Rattle-Repository von Anthropic.
+
+//! Der GroCode-Rechenkern als Rattle-Bibliothek.
+//!
+//! Der Vertrag von `eval` bindet diese Rattle-Funktion an den mit AnTT
+//! maschinengeprüften Kern (Rattle-Pruefung/antt/grocode). Werte sind
+//! 64-Bit-Wörter, Rechnen wickelt über (wrapping) – wie in exprc.
+//! Unterschied zum Original-Interpreter von GroCode: Hier teilt der Kern
+//! durch 0 nicht mit Fehler, sondern mit 0. Dieselbe Vereinbarung wie im
+//! AnTT-Modell; GroCode selbst bricht mit „Teilen durch 0 geht nicht." ab.
+
+#![total]
+
+ghost { use grocode.specs.Twins as twin };
+
+pub enum GroA {
+    Zahl(i64),
+    Plus(Box<GroA>, Box<GroA>),
+    Minus(Box<GroA>, Box<GroA>),
+    Mal(Box<GroA>, Box<GroA>),
+    Durch(Box<GroA>, Box<GroA>),
+    Vorzeichen(Box<GroA>),
+}
+
+impl GroA {
+    /// Wertet den Satzteil aus wie Läufer.wert im GroCode-Interpreter.
+    /// Kein Laufzeit-Check: Die Sicherheit kommt aus den Beweisen.
+    pub fn eval(&self) -> u64
+        ensures { word result ≡ twin.eval self.now }
+    {
+        match self {
+            GroA::Zahl(n) => n.cast_unsigned(),
+            GroA::Plus(l, r) => l.eval().wrapping_add(r.eval()),
+            GroA::Minus(l, r) => l.eval().wrapping_sub(r.eval()),
+            GroA::Mal(l, r) => l.eval().wrapping_mul(r.eval()),
+            GroA::Durch(l, r) => {
+                let rechts = r.eval();
+                if rechts == 0 { 0 } else { l.eval() / rechts }
+            }
+            GroA::Vorzeichen(e) => e.eval().wrapping_neg(),
+        }
+    }
+}
+
+/// Die erste Browserprobe vom 24.12.2026, als Satzteil gebaut: 2+3.
+/// Der Vertrag sagt: Das Ergebnis ist 5. Beweis: probe-2-plus-3 im AnTT-Kern.
+pub fn probe_2_plus_3() -> u64
+    ensures { word result ≡ 5 }
+{
+    GroA::Plus(Box::new(GroA::Zahl(2)), Box::new(GroA::Zahl(3))).eval()
+}
