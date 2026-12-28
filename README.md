@@ -36,3 +36,9 @@ Weitere Prüfbereiche werden nach eigener Prüfung ergänzt. Die Originale bleib
 [GT-BIO-QUER-08 · Drei Punkte. Einer wandert nach rechts.](GT-BIO-QUER-08/README.md)
 
 26.12.2026 · Zwei Zählverfahren im Vergleich an 2.436 künstlich erzeugten Bildpaaren. Mit sichtbarem Fehlerbeispiel und ausführbarer Prüfung.
+
+## Sechster Prüfbereich – Rattle/GroCode-Rechenkern
+
+[Rattle-Prüfung](Rattle-Pruefung/BERICHT.md)
+
+28.12.2026 · GroCode-Rechenkern maschinengeprüft in Lean und Rattle/AnTT. Bericht, Lean-Datei und Proben im Ordner `Rattle-Pruefung/`.
