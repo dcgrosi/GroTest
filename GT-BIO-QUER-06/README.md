@@ -1,11 +1,26 @@
-26.12.2026 · GT-BIO-QUER-06 · GroTeck · GroTest
+26.12.2026	Beziehungslernen und Modulanschluss / Lernen durch Zeigen	ChatGPT, Dennis C. Großer, Navi	GroTest	GT-BIO-QUER-06
 
-# Was bleibt, wenn ich ein Bonbon verschiebe?
+# GT-BIO-QUER-06 – Beziehungslernen, Modulanschluss und interaktive Demo
 
-Dennis C. Großer · Lernidee und Beispiele aus dem 4. und 21. November 2026  
-ChatGPT · technische Umsetzung und Prüfung
+Forschungsvorschlag und interaktive Demo, keine abgeschlossene Abnahme.
 
-**Drei Bonbons liegen links auf dem Tisch.** Schiebe eins nach rechts. Links liegen jetzt zwei. Nimm stattdessen eins vom Tisch. Wieder liegen links zwei. Woran erkennst du den Unterschied?
+## Teil 1: Beziehungslernen und Modulanschluss (Forschung)
+
+### Gesucht
+Kann ein System eine Beziehung aus Beispielen ableiten und auf unbekannte Gegenstände übertragen, ohne die gesuchte Regel vorgegeben zu bekommen?
+
+### Gegeben
+Interne historische Prüfberichte vom 16.12.2026 dokumentieren 25/25 Beobachtungen zum Beziehungslernen, 19/19 zur Spiegelung, 10/10 zum Lernanschluss, 14/14 zur Schattenprüfung und 29/29 zum Rückweganschluss (97/97 teilweise überlappende Beobachtungen). Eine weitere Eigenlernprobe dokumentiert vorgegebene Zuordnungen von 0/3 auf 3/3 bei 4/4 erhaltenen Kontrollfällen. Keine freie Abstraktion oder neuronale Gewichtsänderung nachgewiesen.
+
+### Formel / Anschlussvorschlag
+Vorhandene Module zuerst prüfen: FORM, U-B-U, DenKi, Erfahrungswahl, Erfahrungswechsel, Lernkreislauf, M9 und TÜR. Auswahl nach Erhaltung, Vollständigkeit, Freigabe und Eindeutigkeit gemäß [GroModulbauplan](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroModulbauplan.lean).
+
+### Nachtrag 26.12.2026 – unabhängige Gegenprüfung durch Navi
+Die historische Eigenfassung 0.5 wurde in isolierter Kopie mit Python 3.12.16 erneut ausgeführt: 25/25, 19/19, 10/10, 14/14, 29/29 – bytegleich mit historischen Protokollen (97/97). Synthetische Probe am Anfangswort-Abruf: 2/5 Fälle bestanden. **Erkenntnis:** Der vorhandene Anschluss speichert und findet bestätigte Beziehungen; selbstständige Übertragung auf unbekannte Gegenstände bleibt offen.
+
+## Teil 2: Interaktive Demo – Was bleibt, wenn ich ein Bonbon verschiebe?
+
+Drei Bonbons liegen links auf dem Tisch. Schiebe eins nach rechts. Links liegen jetzt zwei. Nimm stattdessen eins vom Tisch. Woran erkennst du den Unterschied?
 
 | Versuch | Links | Rechts | Auf dem Tisch |
 |---|---|---|---|
@@ -13,28 +28,13 @@ ChatGPT · technische Umsetzung und Prüfung
 | Umlegen | 🍬🍬 | 🍬 | 2 + 1 = 3 |
 | Wegnehmen | 🍬🍬 | – | 2 + 0 = 2 |
 
-Wer nur links zählt, kann beide Fälle verwechseln. Die zweite Gruppe und die Gesamtmenge machen den Unterschied sichtbar.
+**Selbst probieren:** [zeigen.html](zeigen.html) im Browser öffnen (offline-fähig).
 
-## Selbst probieren
+**Prüfstand 26.12.2026:** 30/30 festgelegte Fälle bestanden (Node.js 24). 72 Kombinationen lieferten erwartete Ergebnisse. Merkmale vorgegeben – belegt weder Bilderkennung noch selbstständige Merkmalsentdeckung.
 
-[zeigen.html](zeigen.html) über die Download-Schaltfläche herunterladen und im Browser öffnen. Die Datei funktioniert offline. Wechsle zu Schrauben und wiederhole beide Versuche. Probiere danach eine andere Startmenge. Unter „Wie kommt die Antwort zustande?“ steht das Ergebnis der automatischen Prüfung.
+## Rückwege
+- [GroTest Startzettel](../README.md)
+- [Vorheriger öffentlicher Quellenabrufversuch](../GT-BIO-QUER-03/README.md)
+- [GroTeckMathe](https://github.com/dcgrosi/GroTeckMathe)
 
-## Was prüft das Programm?
-
-Ausgangspunkt ist Dennis’ Idee, durch Zeigen und Vergleichen Beziehungen zu lernen. Beim früheren Quellenabruf hing der Treffer unter anderem am Wort Bonbons. Hier lautet die engere Frage, ob drei beschriftete Beispiele ausreichen, um Mengenänderungen bei anderen Symbolen zuzuordnen.
-
-Die Eingabe enthält zwei Gruppen vor und nach der Handlung. Das Programm zählt Symbole. Für links, rechts und insgesamt ermittelt es jeweils weniger, gleich oder mehr. Es speichert diese drei Merkmale für jedes Bonbonbeispiel zusammen mit dem Namen der Handlung. Beim Vergleich erhält es nur die beiden Zustände. Fehlt das Muster, meldet es „Kein passendes Beispiel“.
-
-## Prüfstand vom 26. Dezember 2026
-
-**30 von 30 festgelegten Fällen bestanden** im JavaScript-Lauf mit Node.js 24. Für Äpfel, Schrauben und Punkte jeweils sieben Zuordnungen und drei Gegenproben. Darunter sind die Aufteilungen von sechs in drei plus drei und vier plus zwei. Unveränderte Gruppen, eine gemischte Änderung und Umlegen in Gegenrichtung bleiben ohne Zuordnung. Letzteres zeigt die Grenze der drei Beispiele.
-
-Die 72 Kombinationen aus vier Symbolen, sechs Startmengen und drei Tasten lieferten mit nachgebildeten Bedienelementen die erwarteten Gruppen, Summen und Bezeichnungen. Die Darstellung auf einem Handy ist noch ungeprüft.
-
-Die Merkmale sind vorgegeben. Die Probe belegt weder Bilderkennung noch selbstständige Entdeckung der Merkmale oder menschliches Lernen. Die Fälle wurden bei der Entwicklung festgelegt. Die Ergebnisse sind mit Trefferquoten einer Textsuche nicht direkt vergleichbar.
-
-**Nächste Gegenprobe** – Kann das Verfahren die Gegenrichtung aus einem zusätzlichen Beispiel übernehmen, ohne die bisherigen Antworten zu verlieren?
-
-[Zurück zum Startzettel](../README.md) · [Frühere Prüfung zum Quellenabruf](../GT-BIO-QUER-03/README.md)
-
-GroTest · GroTeck · GT-BIO-QUER-06 · 26.12.2026
+26.12.2026	97/97 reproduziert; Demo 30/30; Übertragung und Abnahme offen	Navi, ChatGPT	GroTest	GT-BIO-QUER-06
