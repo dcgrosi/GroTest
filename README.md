@@ -1,5 +1,8 @@
 # GroTest – Startzettel
 
+Projektzuordnung: Dennis C. Großer.  
+Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
 GroTest – experimentelle Prüfungen und Browserproben für GroTeck-Projekte.
 
 ## Erster Prüfbereich: GroCode
@@ -42,3 +45,7 @@ Weitere Prüfbereiche werden nach eigener Prüfung ergänzt. Die Originale bleib
 [Rattle-Prüfung](Rattle-Pruefung/BERICHT.md)
 
 28.12.2026 · GroCode-Rechenkern maschinengeprüft in Lean und Rattle/AnTT. Bericht, Lean-Datei und Proben im Ordner `Rattle-Pruefung/`.
+
+Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+29.12.2026	ORCID-Zuordnung ergänzt; Originalinhalt erhalten	Navi	GroTeck	GroTest
