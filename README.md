@@ -1,5 +1,7 @@
 # GroTest – Startzettel
 
+**Herkunft:** Dieses Repository gehört zum GroTeck-Projektweg. Ausgangspunkt und Oberunternehmen ist der GroTeck-Hausmeisterservice; dieses Projekt ist ein daraus hervorgegangener Entwicklungs-, Betriebs- oder Prüfbereich und kein unabhängiger Ursprung.
+
 Projektzuordnung: Dennis C. Großer.  
 Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
 
