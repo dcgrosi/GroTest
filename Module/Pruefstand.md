@@ -33,3 +33,23 @@ python3 GroNetzLokalTransport09122026.py --test
 ```
 
 [Zurück zur Modulübersicht](README.md).
+
+## Ergänzung – Sprach- und Mischmodule
+
+| Lokale JavaScript/Python-Probe | Ergebnis |
+|---|---:|
+| Zwillingsübersetzung, Ausgangsprüfung | 45/45 |
+| Spiegelansicht | 32/32 |
+| Automatische Sprachwahl (Testdoppel) | 41/41 |
+| Mischmodul Sprache/Formel/Code | 18/18 |
+
+136 weitere Prüfpunkte, zusammen 320 begrenzte Prüfpunkte in beiden Ausgaben. Keine tatsächliche Übersetzungsmodell- oder Gerätefreigabe, kein Versand, fremden Code nicht ausführen.
+
+```sh
+cd Modulwerkstatt/Anschlussprobe/Zwillingsuebersetzung
+node test_zwillingsuebersetzung.mjs
+node test_spiegelansicht.mjs
+node test_sprachwahl.mjs
+cd ../Mischmodul
+python3 test_gemischte_nachricht.py
+```

@@ -8,13 +8,15 @@
 
 - [Modulregister](Modulwerkstatt/Modulregister.md) – Funktionen und Rückwege.
 - [Zusammengehörige Testmodule](Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09) – GroCode, Modulwahl, Suchwahl, Suchkern, La-Ola, Modul-Modul, Winzling, Prüfanschluss, Poststelle und lokale Knoten.
+- [Zwillingsübersetzung, automatische Sprachwahl und Spiegelansicht](Modulwerkstatt/Anschlussprobe/Zwillingsuebersetzung) – lokal strukturierte Sprachprüfung, keine Versandfunktion.
+- [Mischmodul](Modulwerkstatt/Anschlussprobe/Mischmodul) – Sprache, Formeln und Code statisch unterscheiden, Original erhalten.
 - [Einzelmodule](Einzelmodule) – Goldener Blitz, U-B-U-Lernvorschlag, Datumsleser, Auftragsfragen.
 - [Prüfmodul](Modulwerkstatt/Pruefmodul.txt) · [Postmodul](Modulwerkstatt/Postmodul.txt) – bereinigte, manuelle Arbeitsbeschreibungen.
 - [Prüfstand](Pruefstand.md) · [Urheberschaft](../URHEBERSCHAFT.md) · [Forschungs-ID](../FORSCHUNGS-ID.md).
 
 ## Benutzung
 
-Python 3.10+; keine Zusatzpakete für diese isolierte Testausgabe. In einem eigenen Testordner ohne persönliche Futter-, Konto- oder Kundendaten ausprobieren. Der Winzling-Kern enthält weder persönliche Texte noch gespeicherte Gewichte. Die Knotenproben verwenden temporäre SQLite-Dateien; der HTTP-Transport bindet ausschließlich an 127.0.0.1, **keine produktive Authentifizierung oder Freigabe ins Internet**. Die feste Testwurzel DENNIS ist keine Sicherheitsauthentifizierung. Der Goldene Blitz braucht einen ausdrücklich gewählten Testjournalpfad.
+Python 3.10+ und Node.js für die Sprach-/Mischmodule; keine Zusatzpakete für diese isolierte Testausgabe. In einem eigenen Testordner ohne persönliche Futter-, Konto- oder Kundendaten ausprobieren. Der Winzling-Kern enthält weder persönliche Texte noch gespeicherte Gewichte. Die Knotenproben verwenden temporäre SQLite-Dateien; der HTTP-Transport bindet ausschließlich an 127.0.0.1, **keine produktive Authentifizierung oder Freigabe ins Internet**. Die feste Testwurzel DENNIS ist keine Sicherheitsauthentifizierung. Der Goldene Blitz braucht einen ausdrücklich gewählten Testjournalpfad. Der separate historische GroCode-Übersetzer ist kein Sandbox-Sicherheitsdienst: nur eigene geprüfte Programme ausführen. Das Mischmodul übersetzt/prüft statisch und führt eingegangenen Code nicht aus.
 
 ## Herkunft und Rechte
 

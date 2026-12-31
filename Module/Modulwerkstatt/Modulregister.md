@@ -22,4 +22,11 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 | Auftragsfragen | Feldfragen ohne echte Kundendaten | [fragen.py](../Einzelmodule/fragen.py) |
 | Datum | Datum einlesen | [luna_datum.py](../Einzelmodule/luna_datum.py) |
 
+| Zwillingsübersetzung | Ausgangskarte, Deutsch zuerst | [zwillingsuebersetzung.mjs](Anschlussprobe/Zwillingsuebersetzung/zwillingsuebersetzung.mjs) |
+| Sprachwahl | Lokales passendes Sprachmodul vorschlagen | [sprachwahl.mjs](Anschlussprobe/Zwillingsuebersetzung/sprachwahl.mjs) |
+| Spiegelansicht | Betrachteransicht, Original erhalten | [spiegelansicht.mjs](Anschlussprobe/Zwillingsuebersetzung/spiegelansicht.mjs) |
+| Mischmodul | Statische Erkennung Sprache/Formel/Code | [gemischte_nachricht.py](Anschlussprobe/Mischmodul/gemischte_nachricht.py) |
+| FORM | Regelbasierter Sprachprototyp | [luna-form-0-3](Quellmodule/GroTeck-Uebersetzerprobe/luna-form-0-3-2026-11-16.py) |
+| GroCode-Übersetzer | Historischer Übersetzer; nur vertrauenswürdige eigene Programme | [grocode-uebersetzer-v3.py](Quellmodule/GroTeck-Uebersetzerprobe/grocode-uebersetzer-v3.py) |
+
 Die Programme sind experimentelle Quellbausteine. Kein Live-Dienst, keine automatische Freigabe. Die feste Testwurzel DENNIS dient ausschließlich der Testidentität, nicht der Authentifizierung. Das Originalarchiv bleibt getrennt.
