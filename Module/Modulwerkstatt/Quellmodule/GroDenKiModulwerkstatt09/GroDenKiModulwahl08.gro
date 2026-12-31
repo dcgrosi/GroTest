@@ -1,0 +1,9 @@
+# Entscheidung am Durchlass. Keine eigenmächtige Aktivierung.
+FUNKTION durchlass(wurzel,bedarf,angebot,erlaubt,neu):(
+ WENN NICHTwurzel:GIB„STOPP:WURZEL“.
+ WENN NICHTbedarf:GIB„SCHLAFEN“.
+ WENN NICHTangebot:GIB„LUECKE“.
+ WENN NICHTerlaubt:GIB„VORLEGEN“.
+ WENN NICHTneu:GIB„RUHE“.
+ GIB„WEITER“.
+).

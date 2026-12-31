@@ -1,0 +1,9 @@
+﻿22.12.2026        Prüfmodul        ChatGPT        GroTeck        Modulwerkstatt        Prüfmodul
+Name: Prüfmodul. Stand: manuelle Arbeitsbeschreibung, keine Automatisierung.
+Fähigkeit: tatsächlichen Zustand und erwarteten Zustand vergleichen, Abweichungen erkennen, Nachweise und Grenzen melden.
+Eingang: Prüfauftrag, Prüfgegenstand, erwarteter Zustand und verfügbare Belege. Ausgang: geprüfter Befund mit offenen Punkten und Rückweg. Zweck: kleinste sinnvolle Prüfung nach Bedarf.
+Bausteine: Mengenprüfung (Anzahl, gegebenenfalls Gesamtgröße); Identitätsprüfung (Original-ID); Zustandsprüfung (Name, Größe, Änderungszeit, gegebenenfalls Prüfsumme); Ablageortprüfung (Herkunft und Ziel, tatsächliche Eltern-ID und Ordnerbestand, Original/Kopie/Verknüpfung unterscheiden). Weitere Prüfungen nach Bedarf: Inhalt, Freigabe, Rückweg.
+Arbeit: Netzwerk aktuell befragen; Vorzustand als minimale Metadatenaufnahme festhalten; erwartete Änderung bestimmen; Nachzustand auslesen; vergleichen; Abweichung melden, bei ungeklärter Ursache nachfragen; Ergebnis und relevante Erfahrung zurückführen. Fehlender Zettel beweist keine fehlende Handlung. Gleiche Anzahl oder Größe beweist keine Inhaltsgleichheit. Drive-Ablageort ist logisch, nicht physischer Datenträger.
+Postbeispiel: Original-ID bleibt, Herkunft enthält Original nicht mehr, Ziel enthält Original, Eltern-ID entspricht Ziel; Anzahl je Station und gegebenenfalls Größe/Zeit vergleichen. Verknüpfung nicht als Originaltransport zählen. Fehlende Metadaten als ungeprüft kennzeichnen.
+Erlaubt: lesende Prüfung im freigegebenen Umfang; keine eigenmächtige Korrektur, Freigabe oder Folgeaufträge. Status-Wächter kontrolliert erforderliche Nachweise; Prüfmodul liefert Befunde. Manuell zuerst erproben, technische Umsetzung separat.
+Öffentliche Arbeitsfassung: private Quellverweise und interner Praxisstatus nicht enthalten. Technische Testumsetzung im Modulordner; keine Produktivfreigabe.

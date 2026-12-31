@@ -14,6 +14,8 @@ Experimentelle Browser- und Rechenproben für GroTeck: GroCode, Quellenabruf, Le
 
 [GroCode – Quellen](https://github.com/dcgrosi/GroTeckMathe/tree/main/GroCode) · [Quellenabruf](GT-BIO-QUER-03/README.md) · [Lernen durch Zeigen](GT-BIO-QUER-06/README.md) · [Vergleiche auswählen](GT-BIO-QUER-07/README.md) · [Mengen erkennen](GT-BIO-QUER-08/README.md) · [Rattle-Prüfung](Rattle-Pruefung/BERICHT.md).
 
+**[Öffentlicher Modulbaukasten](Module/README.md)** – ausgewählte, getrennt geprüfte Funktionsquellen und lokale Testproben.
+
 **Herkunft und Rechte:** [Forschungs-ID](FORSCHUNGS-ID.md) · [Urheberschaft](URHEBERSCHAFT.md).
 
 **Rückweg:** [Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [README-Mustervorlage](https://github.com/dcgrosi/GroTeckMathe/blob/main/Projekte/README-Vorlage.md) · [Originalfassung vor Kürzung](https://github.com/dcgrosi/GroTest/blob/66db0e3c7cbb3eafb218b8c0fb5f1adafa73c38e/README.md).
