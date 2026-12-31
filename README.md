@@ -16,6 +16,8 @@ Experimentelle Browser- und Rechenproben für GroTeck: GroCode, Quellenabruf, Le
 
 **[Öffentlicher Modulbaukasten](Module/README.md)** – ausgewählte, getrennt geprüfte Funktionsquellen und lokale Testproben.
 
+[GT-MODUL-PRUEF-3112 – Forschungsbericht als Arbeitsentwurf](Forschung/GT-MODUL-PRUEF-3112.md). Dokumentierter, begrenzter Teststand, keine unabhängige Begutachtung. Bericht separat vom unveränderten Modulmanifest.
+
 **Herkunft und Rechte:** [Forschungs-ID](FORSCHUNGS-ID.md) · [Urheberschaft](URHEBERSCHAFT.md).
 
 **Rückweg:** [Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [README-Mustervorlage](https://github.com/dcgrosi/GroTeckMathe/blob/main/Projekte/README-Vorlage.md) · [Originalfassung vor Kürzung](https://github.com/dcgrosi/GroTest/blob/66db0e3c7cbb3eafb218b8c0fb5f1adafa73c38e/README.md).
