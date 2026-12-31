@@ -29,4 +29,6 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 | FORM | Regelbasierter Sprachprototyp | [luna-form-0-3](Quellmodule/GroTeck-Uebersetzerprobe/luna-form-0-3-2026-11-16.py) |
 | GroCode-Übersetzer | Historischer Übersetzer; nur vertrauenswürdige eigene Programme | [grocode-uebersetzer-v3.py](Quellmodule/GroTeck-Uebersetzerprobe/grocode-uebersetzer-v3.py) |
 
+| Selbstprüfer | Prüfsummen, Offenlegungsprüfung und fester lokaler Testplan | [Selbstpruefer.py](../Selbstpruefer.py) |
+
 Die Programme sind experimentelle Quellbausteine. Kein Live-Dienst, keine automatische Freigabe. Die feste Testwurzel DENNIS dient ausschließlich der Testidentität, nicht der Authentifizierung. Das Originalarchiv bleibt getrennt.

@@ -53,3 +53,9 @@ node test_sprachwahl.mjs
 cd ../Mischmodul
 python3 test_gemischte_nachricht.py
 ```
+
+## Gemeinsamer Selbstprüfer
+
+[Selbstpruefer.py](Selbstpruefer.py) · [Pruefmanifest.json](Pruefmanifest.json) · [Öffentlichkeitsprüfer](Oeffentlichkeitspruefer.py). Eine Dateiabweichung stoppt vor jedem Test. Die Signaturen sind keine externe Beglaubigung. Der Lauf ist bewusst lokal und manuell; nach einer begründeten Änderung muss der neue Stand separat geprüft und erneut abgeglichen werden.
+
+Der Selbstprüfer wird selbst in fünf temporären Negativproben geprüft: manipulierte oder fehlende Datei, zusätzliche Datei, Symlink, Pfadflucht. In jeder Probe stoppt er vor Start der fachlichen Tests. Auf Plattformen ohne Symlink-Berechtigung meldet dieser Test eine Lücke, keine künstliche Freigabe. 320 fachliche/strukturelle Prüfpunkte plus 5 Selbstprüfer-Negativproben = 325 begrenzte Prüfpunkte bei vollständigem Lauf.

@@ -1,0 +1,161 @@
+{
+  "schema": "GroTeck-Modulmanifest-1",
+  "dateien": [
+    {
+      "pfad": "Einzelmodule/blitz.py",
+      "sha256": "5c23c1637db947ff0eb61f6957c3edd78438d78a07c40338f1ccee42e88420f5"
+    },
+    {
+      "pfad": "Einzelmodule/fragen.py",
+      "sha256": "95bf69a20af7ba036c654d5255a3fb4e4a93334453ae22fe747973118dcfbd5e"
+    },
+    {
+      "pfad": "Einzelmodule/luna_datum.py",
+      "sha256": "f16e4b0130c6c41780f2700eb37add2debeb6d48b5fdebab6683315824cf7bb3"
+    },
+    {
+      "pfad": "Einzelmodule/modul_ubu_lernen.py",
+      "sha256": "d2aa2af394c5eee3a2b4bbd5da9b7e27000f761e37c735c120ff56f370d81fb8"
+    },
+    {
+      "pfad": "Einzelmodule/test_einzelmodule.py",
+      "sha256": "20f9dc771463b3c6229a487f6f72b0e19c505400c5386837bdcc8dd840a3bc9f"
+    },
+    {
+      "pfad": "Modulwerkstatt/Anschlussprobe/Mischmodul/gemischte_nachricht.py",
+      "sha256": "bf9e479c37a4b6a540f9920fb20ec96c143b8acfa9816086f36d9ebeb7d64a64"
+    },
+    {
+      "pfad": "Modulwerkstatt/Anschlussprobe/Mischmodul/test_gemischte_nachricht.py",
+      "sha256": "81ef4895ef9716aa635f3ab7cbcf01ca14fa0c67f50f7149729e4b04070a4e76"
+    },
+    {
+      "pfad": "Modulwerkstatt/Anschlussprobe/Zwillingsuebersetzung/spiegelansicht.mjs",
+      "sha256": "ec8bcdbbf27ebb195e9641a5dbf4ff4a354d90b24da4123e9249864c0fc954f3"
+    },
+    {
+      "pfad": "Modulwerkstatt/Anschlussprobe/Zwillingsuebersetzung/sprachwahl.mjs",
+      "sha256": "fc5a1f39d23f2878e65d20510e20cf74eb8a4c065728bc8df9e0a6ad3a214d24"
+    },
+    {
+      "pfad": "Modulwerkstatt/Anschlussprobe/Zwillingsuebersetzung/test_spiegelansicht.mjs",
+      "sha256": "c8d40eb3da7ee26cb65b31b19ed5f68b9731c05de81a605ba161dacabdcbfc62"
+    },
+    {
+      "pfad": "Modulwerkstatt/Anschlussprobe/Zwillingsuebersetzung/test_sprachwahl.mjs",
+      "sha256": "2239469098b8c04e1a0fb395b51ce321eeb065ad46008d18d41e14c08de2e892"
+    },
+    {
+      "pfad": "Modulwerkstatt/Anschlussprobe/Zwillingsuebersetzung/test_zwillingsuebersetzung.mjs",
+      "sha256": "478dee44bbe6a1df2fae163b6d20b61c1cebf6c403bbbc85388c29058f01a6c2"
+    },
+    {
+      "pfad": "Modulwerkstatt/Anschlussprobe/Zwillingsuebersetzung/zwillingsuebersetzung.mjs",
+      "sha256": "78ca77b2e1cfd116cfa056f3b643bbb23ad4fd27a7e64f1d429bc1b17aaf317b"
+    },
+    {
+      "pfad": "Modulwerkstatt/Modulregister.md",
+      "sha256": "97ae5fc868fdf2e0a8ff7032cc31b8aed98ccaae8f7f4d75ea1a34c5171a4b78"
+    },
+    {
+      "pfad": "Modulwerkstatt/Postmodul.txt",
+      "sha256": "78ad7a3555d735b712e9e3076d1c4275844bd7675cffa82161d99504ec9d746d"
+    },
+    {
+      "pfad": "Modulwerkstatt/Pruefmodul.txt",
+      "sha256": "6157b21f8236554fdc0776481502e90be1c3e16201c1c01bbb23ba5f8b783a5b"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/GroDenKiBeziehungsSuchkern.py",
+      "sha256": "57acdf0722d0e61c93b1d1bb0c29ede34a68869a9c34325482f93a940775572b"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/GroDenKiKnotenStart09122026.py",
+      "sha256": "692e9fcca2f734db50045589e03a75ac1fcd6201b2b7bf816753c57099fbe995"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/GroDenKiKreislauf09122026.py",
+      "sha256": "29015959dc81692218c960a1d661a22827a4d21a837f1af0175d18ed639dd755"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/GroDenKiLaola09.gro",
+      "sha256": "2185b1d4a1f826b18f6eb9db0231fcdd371311722e11dd0afbcc9e813cfcc9ee"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/GroDenKiModulwahl08.gro",
+      "sha256": "ec8a97d0aa054e7e25a8df205fc7abc265cdbce2ed6780c32bcd1b20cb7a213c"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/GroDenKiSuchwahl07.gro",
+      "sha256": "5ab7f9ab75304694c2274007e4fd860fe94ff93401f158411211db09f82f5799"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/GroNetzHandyPoststelle09122026.py",
+      "sha256": "41e79d7d33f0df512afffe18bd5be5fa4eefe6883d6b1b949af3f8fc1eee15d9"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/GroNetzLokalTransport09122026.py",
+      "sha256": "7615f710be727bf4cd3d9b0ca7a234f4ae0a8574e21b674e07678a415147e186"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/grocode-interpreter-2026-12-09.py",
+      "sha256": "d23aed69f19936957460a04505d1742c60e2719b5bf5d173e38eca743dc5f540"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/laola09.py",
+      "sha256": "1c2146345d42a3c539bfdf3a5be4e38b462d888d6f2784879091ec5055509742"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/pruefadapter_probe.py",
+      "sha256": "3ce3d35ff183657dfa305d2773ee9ac54900ff57eb63928ab67e6a589fe273cf"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/pruefe09.py",
+      "sha256": "1b68a3f0757ce3dc0816f52a36d439674f117a89e457f9401f437c082b85687a"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/pruefmodul_anschluss.py",
+      "sha256": "96c3be04b5a7f492dde23db6d17baf16c39eae5ed9a1388178ac4d2664fa67e0"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/werkstatt.py",
+      "sha256": "e88f01cd7ca1365a0039302306b947fef348fe4f999efb8f5448826e9c96ed8c"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/winzling.py",
+      "sha256": "054ec318cddddc7f9187930109c59da68586a3f74d5aba48ec8ceefe6bd6984c"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroDenKiModulwerkstatt09/winzling_pruefadapter_probe.py",
+      "sha256": "3f6f4dbdcaa130e222372a59bfe519322ef156470ea985fd8e625ec1f77fbee5"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroTeck-Uebersetzerprobe/grocode-uebersetzer-v3.py",
+      "sha256": "56be8db8bc55d2b8e5b10ca8fdac46cddb0eee7e69d6d32e429b6dbc77b0138c"
+    },
+    {
+      "pfad": "Modulwerkstatt/Quellmodule/GroTeck-Uebersetzerprobe/luna-form-0-3-2026-11-16.py",
+      "sha256": "131c029a56759fa4bf2eb2417193675a5d2c345349d15a2864610c6fa9e5f053"
+    },
+    {
+      "pfad": "Oeffentlichkeitspruefer.py",
+      "sha256": "f4ab48de2ab097123e8686a7ab30fb970a7e329c5ef15508cda19147b2583026"
+    },
+    {
+      "pfad": "Pruefstand.md",
+      "sha256": "a95437a1d162c45fc350a9e7d9c25a575f4dc1c05455ca146ce96683027dfbac"
+    },
+    {
+      "pfad": "README.md",
+      "sha256": "f822f688ba70f30a052543b74fa72a7cd25742a2818bc21769f6e7403a0d2d96"
+    },
+    {
+      "pfad": "Selbstpruefer.py",
+      "sha256": "66c0e20e38e621d03ba3d52a6313868ac408e1249c7013ad6ec12a66fdfa9bed"
+    },
+    {
+      "pfad": "test_selbstpruefer.py",
+      "sha256": "872ffcec091edd432bcf8531fb5335edbce8d04d2a89b51f34a8fecf613203f0"
+    }
+  ]
+}

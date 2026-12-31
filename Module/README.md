@@ -14,6 +14,14 @@
 - [Prüfmodul](Modulwerkstatt/Pruefmodul.txt) · [Postmodul](Modulwerkstatt/Postmodul.txt) – bereinigte, manuelle Arbeitsbeschreibungen.
 - [Prüfstand](Pruefstand.md) · [Urheberschaft](../URHEBERSCHAFT.md) · [Forschungs-ID](../FORSCHUNGS-ID.md).
 
+## Gesamten Ordner selbst prüfen
+
+```sh
+python3 Selbstpruefer.py
+```
+
+Der manuell gestartete Prüfer überprüft Datei-Liste und SHA-256, dann die Öffentlichkeitsregeln und erst danach 14 feste lokale Testprogramme einschließlich eigener Negativproben. Er stoppt bei Abweichung, fehlendem Node.js oder Fehler; er lädt nichts nach, ändert keine Dateien und startet keine GitHub-Actions. Prüfsummen gelten gegenüber dem vertrauenswürdigen GitHub-Stand, nicht als unabhängige Signatur. Keine automatische Reparatur oder Veröffentlichung.
+
 ## Benutzung
 
 Python 3.10+ und Node.js für die Sprach-/Mischmodule; keine Zusatzpakete für diese isolierte Testausgabe. In einem eigenen Testordner ohne persönliche Futter-, Konto- oder Kundendaten ausprobieren. Der Winzling-Kern enthält weder persönliche Texte noch gespeicherte Gewichte. Die Knotenproben verwenden temporäre SQLite-Dateien; der HTTP-Transport bindet ausschließlich an 127.0.0.1, **keine produktive Authentifizierung oder Freigabe ins Internet**. Die feste Testwurzel DENNIS ist keine Sicherheitsauthentifizierung. Der Goldene Blitz braucht einen ausdrücklich gewählten Testjournalpfad. Der separate historische GroCode-Übersetzer ist kein Sandbox-Sicherheitsdienst: nur eigene geprüfte Programme ausführen. Das Mischmodul übersetzt/prüft statisch und führt eingegangenen Code nicht aus.
