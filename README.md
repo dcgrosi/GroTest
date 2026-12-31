@@ -25,3 +25,8 @@ Experimentelle Browser- und Rechenproben für GroTeck: GroCode, Quellenabruf, Le
 Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsansicht, keine neue Fachabnahme, Berechtigungsänderung oder Produktivfreigabe.
 
 31.12.2026	Modulare Navigation; Original erhalten	Navi (KI-Unterstützung)	GroTeck	GroTest
+
+
+## GT-GITLAB-PRUEFSTAND-3112 – einmalige Gegenprüfung
+
+31.12.2026 · [Öffentlicher GitLab-Prüfstand](https://gitlab.com/dcgrosi/groteck-pruefstand) · [gezielt gestartete Pipeline #2](https://gitlab.com/dcgrosi/groteck-pruefstand/-/pipelines/3267203481). Fixierte öffentliche Quellen: GroTeckMathe `980a695cc77cda2fc075c42b4f8eb59f4af23861` (53 Lean-Dateien), GroTest Modulbaukasten `972f3f4b4dbdb78b9bd1d4a35483f7fbfa802603` (Selbstprüfer). Ein GitLab-Job, keine automatische Wiederholung; Start bestätigt, Prüfresultat noch ausstehend. Die Originalbeweise bleiben unverändert, private Quellen werden nicht übertragen. Keine neue GitHub-CI.
