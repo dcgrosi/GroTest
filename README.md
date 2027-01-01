@@ -30,3 +30,12 @@ Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsa
 ## GT-GITLAB-PRUEFSTAND-3112 – einmalige Gegenprüfung
 
 31.12.2026 · [Öffentlicher GitLab-Prüfstand](https://gitlab.com/dcgrosi/groteck-pruefstand) · [gezielt gestartete Pipeline #2](https://gitlab.com/dcgrosi/groteck-pruefstand/-/pipelines/3267203481). Fixierte öffentliche Quellen: GroTeckMathe `980a695cc77cda2fc075c42b4f8eb59f4af23861` (53 Lean-Dateien), GroTest Modulbaukasten `972f3f4b4dbdb78b9bd1d4a35483f7fbfa802603` (Selbstprüfer). Ein GitLab-Job erfolgreich abgeschlossen: 53/53 unterschiedliche Lean-Dateien jeweils einmal, 39/39 Manifest-Prüfsummen, 14 Testprogramme mit 325/325 begrenzten Prüfpunkten, 21/21 Modulregister-Tests, zwei Quellcommit-Identitäten bestätigt; keine sorry-Warnung oder sorryAx im Protokoll. [Original-Jobprotokoll](https://gitlab.com/dcgrosi/groteck-pruefstand/-/jobs/19433559006), Dauer 103,68 Sekunden, kein Retry. Die Originalbeweise bleiben unverändert, private Quellen werden nicht übertragen. Keine neue GitHub-CI.
+
+
+## Herkunft und Beiträge – Nachtrag 01.01.2027
+
+- **Eigener Beitrag:** Dennis Christian Großer / GroTeck; experimentelle Prüfungen und Browserproben, Ausarbeitung und Gegenprüfung mit KI-Unterstützung. [Historische Projektbeschreibung](https://github.com/dcgrosi/GroTest/blob/66db0e3c7cbb3eafb218b8c0fb5f1adafa73c38e/README.md). Die dokumentierte GroCode-Quelle liegt bei [GroTeckMathe](https://github.com/dcgrosi/GroTeckMathe/tree/main/GroCode), die hier freigegebenen Module sind ausgewählte Testausgaben.
+- **Fremdleistung:** [Rattle/AnTT von Anthropic](https://github.com/anthropics/rattle) und [Lean 4](https://github.com/leanprover/lean4) sind externe Prüfwerkzeuge. [Prüfbericht](Rattle-Pruefung/BERICHT.md): 11 Lean-Aussagen am GroCode-Rechenkern geprüft; Rattle/AnTT-Entwurf dokumentiert, Rattle-Compiler in der damaligen Umgebung nicht gebaut. Kein eigener Rattle-Ursprungsanspruch und keine Produktivfreigabe.
+- Rechte und Lizenz je Quellmodul separat prüfen. Keine pauschale Lizenz sämtlicher Testausgaben.
+
+01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
