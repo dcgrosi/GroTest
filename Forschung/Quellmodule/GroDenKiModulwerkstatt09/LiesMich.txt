@@ -1,0 +1,35 @@
+GroDenKi 0.8 – Modulwerkstatt, 09.12.2026
+Separater Python-3-Sandkasten. Start: python werkstatt.py
+Nur Standardbibliothek; kein Netz, keine Installation, keine echten Daten.
+
+Herkunft:
+Wurzelauskunft: [interne Originalquelle]
+Modul-Modul: [interne Originalquelle]
+Wechselwirkung: [interne Originalquelle]
+Winzling-Original aus Paket: [interne Originalquelle]
+Winzling-Regeln: [interne Originalquelle]
+Bestandsabgleich: [interne Originalquelle]
+
+Unverändert: winzling.py, GroCode-Interpreter, Suchwahl 0.7, bisheriger Suchkern.
+Neu: Modulvertrag, bedarfsbezogene Wahl kürzester ausreichender Modulfolge
+(nach Anzahl, nicht Laufzeit/Energie), GroCode-Durchlass, begrenzte Laola-Probe,
+append-only Lernpuffer und Winzling-Adapter. Angebot/Nachfrage werden als
+vorgegebene Datentypen modelliert, keine freie Sinnsuche. Laola verfolgt
+explizit deklarierte Abhängigkeiten, nicht automatisch erkannte semantische
+Wirkungen. Der Zustand ist in diesem Test eine Zeichenkette, keine vollständige
+Zustandsabbildung. Wiederholung desselben Zustands bleibt still. Ereignis-ID-
+Konflikte werden erkannt, die Welle ist nur im RAM. Keine produktive Rechteprüfung;
+synthetisch ist ein Testmerkmal, kein Datenschutzfilter.
+
+Lernen: Eine künstliche Suchspur wird als Futter angeboten; im Test wird ein Ja
+simuliert. Ohne Ja kein Eintrag. Der Original-Transformer trainiert 24 Schritte
+auf wiederholten Zeichenmustern. Die Messprobe stammt aus demselben kleinen
+Korpus: ein Lernsignal, kein Nachweis von Generalisierung oder Bedeutung.
+Gewichte bleiben im RAM, kein neues produktives Modell und keine automatische
+Freigabe. Der Test-Lernpuffer wird erneut geöffnet und gelesen; am Ende werden
+alle Testdaten im temporären Verzeichnis entfernt. Das echte Wissen bleibt
+unverändert. Kein Dauerbetrieb, kein Android-APK, keine Live-Verbindung.
+0.7 HTML wurde nicht geändert. Kein Drive-Schreibzugriff.
+Nächster Schritt: getrennte Lern- und Testtexte, explizite Versionsfreigabe,
+Anschluss an tatsächliche Handyoberfläche; Original-FORM und DenKi-Schema 2
+sind nicht integriert. Vor Produktiveinbau unabhängige Gegenprobe.
