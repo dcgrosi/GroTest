@@ -1,0 +1,12 @@
+# GroCode – Dennis C. Großer, Kimi und Claude. Suchwahl 0.7 [M] Navi.
+FUNKTION suchwahl(wurzel,frage,warum,alternative,herkunft,wirkung,weg,luecke):(
+ WENN NICHTwurzel:GIB„STOPP:WURZEL“.
+ WENN NICHTfrage:GIB„STOPP:FRAGE“.
+ WENN alternative:GIB„ALTERNATIVE“.
+ WENN warum:GIB„NOTWENDIGKEIT“.
+ WENN herkunft:GIB„HERKUNFT“.
+ WENN wirkung:GIB„WIRKUNG“.
+ WENN weg:GIB„WEG“.
+ WENN luecke:GIB„LUECKE“.
+ GIB„SINN“.
+).
