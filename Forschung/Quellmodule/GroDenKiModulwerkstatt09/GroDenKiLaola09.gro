@@ -1,0 +1,32 @@
+# Begrenzte La-Ola-Probe: acht Stationen, keine neue Sprachsyntax.
+# GroCode berechnet Freigabe und erreichbare Stationen.
+# Jede Station wird durch eine Zweierpotenz dargestellt. 0 bedeutet kein Bezug.
+FUNKTION blitz(wurzel,bedarf,angebot,abgabe,annahme):(
+ GIB durchlass(wurzel,bedarf,angebot,abgabe UND annahme,WAHR).
+).
+FUNKTION enthaelt(maske,bit):(
+ 128⇒p.
+ SOLANGE p>bit:((WENN maske>=p:maske-p⇒maske.),p/2⇒p.).
+ GIB maske>=bit.
+).
+FUNKTION vereinige(a,b):(
+ 1⇒p.
+ SOLANGE p<=128:((WENN enthaelt(b,p),NICHTenthaelt(a,p):a+p⇒a.),p*2⇒p.).
+ GIB a.
+).
+FUNKTION reichweite(start,k0,k1,k2,k3,k4,k5,k6,k7):(
+ start⇒stand.
+ 0⇒alt.
+ SOLANGE NICHTstand=alt:(
+ stand⇒alt.
+ (WENN enthaelt(alt,1):vereinige(stand,k0)⇒stand.),
+ (WENN enthaelt(alt,2):vereinige(stand,k1)⇒stand.),
+ (WENN enthaelt(alt,4):vereinige(stand,k2)⇒stand.),
+ (WENN enthaelt(alt,8):vereinige(stand,k3)⇒stand.),
+ (WENN enthaelt(alt,16):vereinige(stand,k4)⇒stand.),
+ (WENN enthaelt(alt,32):vereinige(stand,k5)⇒stand.),
+ (WENN enthaelt(alt,64):vereinige(stand,k6)⇒stand.),
+ (WENN enthaelt(alt,128):vereinige(stand,k7)⇒stand.).
+ ).
+ GIB stand-start.
+).
