@@ -1,0 +1,18 @@
+PASS | 100 verschiedene Dokumentknoten vorhanden
+PASS | 100 bestätigte fachliche Rückwege zu H01
+PASS | 100 deklarierte Kopien ergeben genau einen Ursprung
+PASS | zweiter Hersteller plus eigener Erfahrungsverbund ergeben drei deklarierte Gruppen
+PASS | fünf mehrstufige Herkunftsketten ergeben einen Ursprung
+PASS | mehrere tatsächliche deklarierte Eltern bleiben getrennt
+PASS | unbekannter Ursprung nicht als unabhängig gezählt
+PASS | unbestätigter Herkunftsbezug bleibt offen
+PASS | Zyklus endet ohne erfundenen Ursprung
+PASS | fachliche Ähnlichkeit ist kein Herkunftsbeleg
+PASS | teilweise bekannte Herkunft bleibt als unvollständig markiert
+PASS | Gegenprobe: 100 ausdrücklich getrennte Ursprungskennungen bleiben 100
+PASS | Grenze: zwei falsch als eigenständig deklarierte IDs werden nicht automatisch erkannt
+PASS | Blitz speichert 100 Meldungen; zählt sie nicht als 100 Pfade
+PASS | eine Gegenmeldung bleibt Widerspruch trotz 100 Bestätigungen
+PASS | andere Ziel-/Messkontexte bleiben getrennt
+PASS | Grenze: Blitz selbst gibt Herkunftsgruppen nicht als eigene Kennzahl zurück
+{"pass": 17, "checks": ["100 verschiedene Dokumentknoten vorhanden", "100 bestätigte fachliche Rückwege zu H01", "100 deklarierte Kopien ergeben genau einen Ursprung", "zweiter Hersteller plus eigener Erfahrungsverbund ergeben drei deklarierte Gruppen", "fünf mehrstufige Herkunftsketten ergeben einen Ursprung", "mehrere tatsächliche deklarierte Eltern bleiben getrennt", "unbekannter Ursprung nicht als unabhängig gezählt", "unbestätigter Herkunftsbezug bleibt offen", "Zyklus endet ohne erfundenen Ursprung", "fachliche Ähnlichkeit ist kein Herkunftsbeleg", "teilweise bekannte Herkunft bleibt als unvollständig markiert", "Gegenprobe: 100 ausdrücklich getrennte Ursprungskennungen bleiben 100", "Grenze: zwei falsch als eigenständig deklarierte IDs werden nicht automatisch erkannt", "Blitz speichert 100 Meldungen; zählt sie nicht als 100 Pfade", "eine Gegenmeldung bleibt Widerspruch trotz 100 Bestätigungen", "andere Ziel-/Messkontexte bleiben getrennt", "Grenze: Blitz selbst gibt Herkunftsgruppen nicht als eigene Kennzahl zurück"], "scope": "deklarierte Quellenbeziehungen; kein automatischer Wahrheits- oder Unabhängigkeitsnachweis"}

@@ -1,0 +1,6 @@
+PASS | Bell-Gesamtzustand ist normiert und rein
+PASS | Beide Teilsysteme besitzen wohldefinierte gemischte Zustände
+PASS | Universelles Klonen nichtorthogonaler Eingaben verletzt Überlappungserhaltung
+PASS | Eine ideale Paritätsmessung kann einen Eigenzustand unverändert lassen
+PASS | Nichtselektive Z-Messung entfernt diese Kohärenz, erhält Normierung
+{"pass": 5, "checks": ["Bell-Gesamtzustand ist normiert und rein", "Beide Teilsysteme besitzen wohldefinierte gemischte Zustände", "Universelles Klonen nichtorthogonaler Eingaben verletzt Überlappungserhaltung", "Eine ideale Paritätsmessung kann einen Eigenzustand unverändert lassen", "Nichtselektive Z-Messung entfernt diese Kohärenz, erhält Normierung"], "scope": "exakte rationale Matrizen und Überlappungsquadrate; Standardbeispiele, keine eigene physikalische Theorie"}

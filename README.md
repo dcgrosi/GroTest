@@ -39,3 +39,7 @@ Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsa
 - Rechte und Lizenz je Quellmodul separat prüfen. Keine pauschale Lizenz sämtlicher Testausgaben.
 
 01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
+
+## GT-QUANTENSCHUTZ-0201 – öffentliche Gegenprobe
+
+02.01.2027 · Dennis Christian Großer · ORCID 0009-0001-0727-9505 · KI-Unterstützung ausgewiesen. [Quantenschutz, Herkunft und Beziehungsnetz: Forschungsbericht, zwei ausführbare Prüfadapter und Logs](Forschung/GT-QUANTENSCHUTZ-0201/README.md). 17/17 erwartete Softwarebeobachtungen inklusive zweier Grenzen, 5/5 exakte quantenmathematische Standardbeispiele. Historische Blaupause 14.09. und Quantenschutz-Übergabezettel 16.10. als Ursprung. Keine unabhängige Fachabnahme, kein Quantencomputer, keine private Datenfreigabe.
