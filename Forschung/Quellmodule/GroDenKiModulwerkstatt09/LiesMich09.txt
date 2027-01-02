@@ -1,0 +1,41 @@
+GroDenKi Modulwerkstatt 0.9 | 09.12.2026 | isolierte Testfassung
+Start: python pruefe09.py (Python 3, Standardbibliothek; kein Netz).
+Regression: python werkstatt.py (unveraenderte Fassung 0.8).
+
+[B/P] Herkunft: Wurzel DENNIS, 49 Punkte/60 aktive/42 historische Beziehungen.
+[interne Originalquelle]
+Modul-Modul: [interne Originalquelle]
+Wechselwirkungsmodul: [interne Originalquelle]
+GroCode-Wechselwirkung: [interne Originalquelle]
+Sicherheit in jedem Modul: [interne Originalquelle]
+Bibel Band 4 Zuwachs, Bescheid 24.11.: FORM wiederverwenden, Inhalt unabhaengig pruefen, keine eigenmaechtige Speicherung. FORM 0.3 ist in dieser Probe noch nicht gekoppelt.
+
+[M] Neue Dateien: GroDenKiLaola09.gro, laola09.py, pruefe09.py.
+GroCode berechnet beidseitigen Durchlass (Bedarf, Angebot, Abgabe, Annahme)
+und die erreichbare Teilmenge eines statischen Graphen. Der Python-Adapter
+validiert die Testdaten, codiert maximal acht Stationen als Bitmasken und
+liefert geplante Meldungen. Die GroCode-Funktionen nutzen nur vorhandene
+Sprachelemente; der Originalinterpreter wurde nicht geaendert. Kein Python-
+Quelltext wird aus GroCode erzeugt. Die Reihenfolge der Ausgabe ist die
+Stationsliste, nicht die zeitliche Wellenfolge. Nicht mit einem dynamischen
+Ereignisverteiler oder einer inhaltlichen Wirkungserkennung verwechseln.
+Die lokale Spur (ID, Quelle, Rueckweg) wird nicht mit den Zielmeldungen
+weitergegeben. Ereignis-ID und Zustandsvergleich liegen im Adapter im RAM.
+Der Durchlass ist nur eine Testregel, keine belastbare Authentifizierung,
+Rechteverwaltung oder Prozessisolation. 'DENNIS' und synthetisch=True sind
+Testmarkierungen. Die Ausgabe plant Ziele; sie versendet nichts. Kein
+Zugriff auf echte private Daten. Maximal 256 Ereignisse je Testinstanz.
+Keine Haus-Chiffre eingebaut: vorhandene Varianten nicht als sicher belegt.
+Winzling verwendet den unveraenderten Originalkern. Freigabe im Test ist
+simuliert. Lernverlust auf kleinem identischem Korpus, keine freie Semantik,
+keine dauerhafte Gewichtsuebernahme. Wissen bleibt unveraendert.
+
+[P] 25 neue Pruefpunkte bestanden (inkl. 32 Durchlasskombinationen und 64
+Graph-Gegenproben); 23 bestehende Pruefpunkte erneut bestanden. Die neue
+Laola-Probe ist im Testkreislauf mit vorhandener Suche und Lernpuffer
+verbunden. Kein Austausch der alten Laola-Klasse in werkstatt.py; die
+Originaldateien aus 0.8 bleiben bytegleich. Keine Android-Ausfuehrung,
+keine Live-Verbindung, keine Aenderung auf Drive, keine Produktivfreigabe.
+Naechster kleinster Schritt: gleiche Probe mit dynamischem Modulregister
+und Rueckmeldung am SVP; Sammlungen in GroCode nur bei tatsaechlichem Bedarf
+nach Blaupause implementieren. Unabhaengige Gegenpruefung offen.
